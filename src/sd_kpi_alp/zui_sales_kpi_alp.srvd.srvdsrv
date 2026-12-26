@@ -1,0 +1,4 @@
+@EndUserText.label: 'Sales KPI Service'
+define service ZUI_SALES_KPI_ALP {
+  expose ZC_SalesKPI_ALP as SalesKPI;
+}

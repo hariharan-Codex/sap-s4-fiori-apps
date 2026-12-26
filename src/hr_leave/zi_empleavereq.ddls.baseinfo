@@ -1,0 +1,7 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZEMP_LEAVE_REQ"
+    ]
+  }
+}
