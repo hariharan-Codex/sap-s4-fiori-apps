@@ -1,0 +1,4 @@
+@EndUserText.label: 'Employee Leave Service'
+define service ZUI_EMPLEAVE {
+  expose ZC_EmpLeaveReq as Leave;
+}
