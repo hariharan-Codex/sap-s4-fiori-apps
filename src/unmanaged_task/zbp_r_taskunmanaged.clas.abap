@@ -1,0 +1,5 @@
+CLASS zbp_r_taskunmanaged DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zr_taskunmanaged.
+ENDCLASS.
+
+CLASS zbp_r_taskunmanaged IMPLEMENTATION.
+ENDCLASS.

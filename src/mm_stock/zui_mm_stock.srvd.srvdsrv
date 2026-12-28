@@ -1,0 +1,4 @@
+@EndUserText.label: 'Material Stock Service'
+define service ZUI_MM_STOCK {
+  expose ZC_MaterialStock;
+}

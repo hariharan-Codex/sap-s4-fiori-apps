@@ -1,0 +1,4 @@
+@EndUserText.label: 'unmanaged case'
+define service ZUI_TASK_UNMGD {
+  expose ZR_TaskUnmanaged;
+}

@@ -1,0 +1,24 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Stock', typeNamePlural: 'Material Stock' }
+
+annotate entity ZC_MaterialStock with
+{
+  @UI: { lineItem: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Material;
+
+  @UI: { lineItem: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  @Consumption.valueHelpDefinition: [{ entity: { name: 'I_Plant', element: 'Plant' } }]
+  Plant;
+
+  @UI: { lineItem: [{ position: 30 }] }
+  StorageLocation;
+
+  @UI: { lineItem: [{ position: 40 }] }
+  AvailableStock;
+
+  @UI: { lineItem: [{ position: 50, criticality: 'Criticality', criticalityRepresentation: #WITH_ICON }] }
+  StockStatus;
+
+  @UI.hidden: true
+  Criticality;
+}

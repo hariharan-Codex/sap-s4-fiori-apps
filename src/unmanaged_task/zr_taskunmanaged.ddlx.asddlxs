@@ -1,0 +1,27 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: { typeName: 'Task', 
+typeNamePlural: 'Unmanaged Tasks', 
+title: { value: 'TaskId' }, 
+description: { value: 'Title' } }
+
+annotate entity ZR_TaskUnmanaged with
+{
+  @UI.facet: [{ id: 'TaskFG', 
+  label: 'Task Details', 
+  type: #FIELDGROUP_REFERENCE, 
+  targetQualifier: 'TaskInfo', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], selectionField: [{ position: 10 }], 
+  fieldGroup: [{ qualifier: 'TaskInfo', position: 10 }] }
+  @EndUserText.label: 'Task ID'
+  TaskId;
+
+  @UI: { lineItem: [{ position: 20 }], 
+  fieldGroup: [{ qualifier: 'TaskInfo', position: 20 }] }
+  Title;
+
+  @UI: { lineItem: [{ position: 30 }], 
+  fieldGroup: [{ qualifier: 'TaskInfo', position: 30 }] }
+  Status;
+}
