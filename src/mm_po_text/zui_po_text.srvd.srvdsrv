@@ -1,0 +1,6 @@
+@EndUserText.label: 'expose ZC_POHeaderText as PurchaseOrders'
+define service ZUI_PO_TEXT
+{
+    expose ZC_POHEADERTEXT;
+    
+}
